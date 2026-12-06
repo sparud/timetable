@@ -13,6 +13,8 @@ npx homey app run                     # dev mode with live logs (app is removed 
 ./artwork/build.sh                    # regenerate all PNGs from artwork/*.svg (needs rsvg-convert)
 ```
 
+The Homey CLI is a devDependency (4.x, locked); always `npx homey`. There is no global one.
+
 `npm test` has no filtering — each test file is a single plain-node file of `check(name, fn)`
 blocks that prints a pass/fail line each. To run one case, comment out the others or add a
 name filter; there is no test framework. `test/dst.js` covers the scheduler and weekday
